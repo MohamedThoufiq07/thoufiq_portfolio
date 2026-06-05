@@ -8,7 +8,8 @@
   <title>thoufiqportfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap"
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
@@ -17,12 +18,10 @@
 
 <body>
 
-
-
   <!-- ===== NAVBAR ===== -->
   <nav class="navbar" id="navbar">
     <div class="nav-inner">
-      <a href="#" class="nav-logo">thoufiqportfolio</a>
+      <a href="#" class="nav-logo">thoufiq<span class="logo-dot">.</span></a>
       <ul class="nav-menu" id="nav-menu">
         <li><a href="#home" class="nav-link">Home</a></li>
         <li><a href="#skills" class="nav-link">Skills</a></li>
@@ -37,110 +36,101 @@
   </nav>
 
   <!-- ===== HERO ===== -->
-  <section id="home" class="hero">
+  <header id="home" class="hero">
     <div class="container hero-grid">
       <div class="hero-text">
-        <p class="hero-hi">Full Stack Developer</p>
-        <h1 class="hero-name">thoufiqportfolio</h1>
-        <h2 class="hero-role">Building Scalable Web Solutions</h2>
+        <p class="eyebrow">Full Stack Developer</p>
+        <h1 class="hero-name">Mohamed<br /><em>Thoufiq</em></h1>
+        <p class="hero-role">Building <em>Scalable</em> Web Solutions</p>
+        <div class="hero-rule"></div>
         <p class="hero-edu">B.E (Computer Science and Engineering) Honours @ SCAD CET</p>
-        <p class="hero-status"><strong></strong>Fresher | Open to Opportunity</strong></p>
+        <p class="hero-status">Fresher &mdash; Open to Opportunity</p>
         <p class="hero-desc">Building robust, scalable, and user-centric web applications. Focused on clean code and
           efficient architecture.</p>
 
         <div class="hero-btns">
-          <a href="#projects" class="btn btn-glow">View Projects</a>
-          <a href="/resume.html" target="_blank" class="btn btn-glass"><i class="fas fa-file-download"></i> Download
-            Resume</a>
+          <a href="#projects" class="btn btn-ink">View Projects <span class="btn-arrow">&#10230;</span></a>
+          <a href="/resume.html" target="_blank" class="btn btn-line">Download Resume</a>
         </div>
       </div>
+
       <div class="hero-visual">
-        <div class="profile-container">
-          <div class="profile-frame">
-            <img src="/profile.jpg" alt="Mohamed Thoufiq" class="profile-img"
-              onerror="this.parentElement.innerHTML='<div class=\'profile-fallback\'>TP</div>'">
+        <div class="portrait">
+          <div class="portrait-frame">
+            <img src="/profile.jpg" alt="Mohamed Thoufiq" class="portrait-img"
+              onerror="this.parentElement.innerHTML='<div class=\'portrait-fallback\'>MT</div>'">
           </div>
-          <p class="profile-subtitle">MERN STACK DEVELOPER</p>
+          <p class="portrait-caption">Mern Stack Developer</p>
         </div>
       </div>
     </div>
-
-  </section>
+    <a href="#skills" class="hero-scroll" aria-label="Scroll down">&darr;</a>
+  </header>
 
   <!-- ===== SKILLS ===== -->
   <section id="skills" class="section">
     <div class="container">
-      <h2 class="sec-title">Technical Skills</h2>
+      <div class="sec-head anim">
+        <span class="sec-no">01</span>
+        <h2 class="sec-title">Technical <em>Skills</em></h2>
+      </div>
 
       <!-- Frontend -->
-      <div class="skill-category">
-        <h3 class="skill-cat-title">Frontend</h3>
-        <div class="skills-grid">
-          <div class="skill-tile">
-            <i class="devicon-html5-plain colored"></i>
-            <span>HTML5</span>
+      <div class="skill-row anim">
+        <h3 class="skill-cat">Frontend</h3>
+        <div class="skill-list">
+          <div class="skill-item">
+            <i class="devicon-html5-plain"></i><span>HTML5</span>
           </div>
-          <div class="skill-tile">
-            <i class="devicon-css3-plain colored"></i>
-            <span>CSS3</span>
+          <div class="skill-item">
+            <i class="devicon-css3-plain"></i><span>CSS3</span>
           </div>
-          <div class="skill-tile">
-            <i class="devicon-javascript-plain colored"></i>
-            <span>JavaScript</span>
+          <div class="skill-item">
+            <i class="devicon-javascript-plain"></i><span>JavaScript</span>
           </div>
-          <div class="skill-tile">
-            <i class="devicon-react-original colored"></i>
-            <span>React</span>
+          <div class="skill-item">
+            <i class="devicon-react-original"></i><span>React</span>
           </div>
         </div>
       </div>
 
       <!-- Backend -->
-      <div class="skill-category">
-        <h3 class="skill-cat-title">Backend</h3>
-        <div class="skills-grid">
-          <div class="skill-tile">
-            <i class="devicon-java-plain colored"></i>
-            <span>Java</span>
+      <div class="skill-row anim">
+        <h3 class="skill-cat">Backend</h3>
+        <div class="skill-list">
+          <div class="skill-item">
+            <i class="devicon-java-plain"></i><span>Java</span>
           </div>
-          <div class="skill-tile">
-            <i class="devicon-nodejs-plain colored"></i>
-            <span>Node.js</span>
+          <div class="skill-item">
+            <i class="devicon-nodejs-plain"></i><span>Node.js</span>
           </div>
-          <div class="skill-tile">
-            <i class="devicon-c-plain colored"></i>
-            <span>C</span>
+          <div class="skill-item">
+            <i class="devicon-c-plain"></i><span>C</span>
           </div>
-          <div class="skill-tile">
-            <i class="devicon-python-plain colored"></i>
-            <span>Python</span>
+          <div class="skill-item">
+            <i class="devicon-python-plain"></i><span>Python</span>
           </div>
-          <div class="skill-tile">
-            <i class="devicon-typescript-plain colored"></i>
-            <span>TypeScript</span>
+          <div class="skill-item">
+            <i class="devicon-typescript-plain"></i><span>TypeScript</span>
           </div>
-          <div class="skill-tile">
-            <i class="devicon-nestjs-plain colored"></i>
-            <span>NestJS</span>
+          <div class="skill-item">
+            <i class="devicon-nestjs-plain"></i><span>NestJS</span>
           </div>
         </div>
       </div>
 
       <!-- Databases -->
-      <div class="skill-category">
-        <h3 class="skill-cat-title">Databases</h3>
-        <div class="skills-grid">
-          <div class="skill-tile">
-            <i class="devicon-mongodb-plain colored"></i>
-            <span>MongoDB</span>
+      <div class="skill-row anim">
+        <h3 class="skill-cat">Databases</h3>
+        <div class="skill-list">
+          <div class="skill-item">
+            <i class="devicon-mongodb-plain"></i><span>MongoDB</span>
           </div>
-          <div class="skill-tile">
-            <i class="devicon-mysql-plain colored"></i>
-            <span>MySQL</span>
+          <div class="skill-item">
+            <i class="devicon-mysql-plain"></i><span>MySQL</span>
           </div>
-          <div class="skill-tile">
-            <i class="devicon-postgresql-plain colored"></i>
-            <span>PostgreSQL</span>
+          <div class="skill-item">
+            <i class="devicon-postgresql-plain"></i><span>PostgreSQL</span>
           </div>
         </div>
       </div>
@@ -148,23 +138,22 @@
   </section>
 
   <!-- ===== INSTITUTE ===== -->
-  <section id="institute" class="section">
-    <div class="container text-center">
-      <h2 class="sec-title">Institute</h2>
+  <section id="institute" class="section section-tinted">
+    <div class="container">
+      <div class="sec-head anim">
+        <span class="sec-no">02</span>
+        <h2 class="sec-title">Insti<em>tute</em></h2>
+      </div>
 
       <div class="institute-grid">
         <div class="inst-item anim">
-          <div class="inst-logo-placeholder">
-            <i class="fas fa-university"></i>
-          </div>
+          <span class="inst-icon"><i class="fas fa-university"></i></span>
           <h3 class="inst-name">SCAD College of Engineering and Technology</h3>
           <p class="inst-details">SCAD College of Engineering and Technology</p>
         </div>
 
         <div class="inst-item anim">
-          <div class="inst-logo-placeholder">
-            <i class="fas fa-graduation-cap"></i>
-          </div>
+          <span class="inst-icon"><i class="fas fa-graduation-cap"></i></span>
           <h3 class="inst-name">Anna University</h3>
           <p class="inst-details">B.E. Computer Science and Engineering 2022 - 2026</p>
           <p class="inst-passout">Year of Passout: 2026</p>
@@ -176,54 +165,61 @@
   <!-- ===== PROJECTS ===== -->
   <section id="projects" class="section">
     <div class="container">
-      <h2 class="sec-title">Featured Projects</h2>
-      <div class="projects-grid">
+      <div class="sec-head anim">
+        <span class="sec-no">03</span>
+        <h2 class="sec-title">Featured <em>Projects</em></h2>
+      </div>
 
-        <article class="proj-card anim">
-          <div class="proj-icon purple"><i class="fas fa-user-graduate"></i></div>
-          <h3 class="proj-title">Student Management System</h3>
-          <p class="proj-stack">React · Node.js · Express · PostgreSQL</p>
-          <ul class="proj-features">
-            <li>Comprehensive student records management</li>
-            <li>JWT authentication & secure admin dashboard</li>
-            <li>PostgreSQL database for reliable data storage</li>
-          </ul>
-          <div class="proj-btns">
-            <a href="#" class="btn btn-glow btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-            <a href="https://github.com/MohamedThoufiq07" target="_blank" class="btn btn-glass btn-sm"><i
-                class="fab fa-github"></i> Code</a>
+      <div class="projects-list">
+
+        <article class="proj-entry anim">
+          <span class="proj-index">01</span>
+          <div class="proj-body">
+            <h3 class="proj-title">Student Management System</h3>
+            <p class="proj-stack">React &middot; Node.js &middot; Express &middot; PostgreSQL</p>
+            <ul class="proj-features">
+              <li>Comprehensive student records management</li>
+              <li>JWT authentication &amp; secure admin dashboard</li>
+              <li>PostgreSQL database for reliable data storage</li>
+            </ul>
+            <div class="proj-links">
+              <a href="#" class="text-link">Live Demo <span>&#10230;</span></a>
+              <a href="https://github.com/MohamedThoufiq07" target="_blank" class="text-link">Code <span>&#10230;</span></a>
+            </div>
           </div>
         </article>
 
-        <article class="proj-card anim">
-          <div class="proj-icon teal"><i class="fas fa-spa"></i></div>
-          <h3 class="proj-title">BookSaloonz</h3>
-          <p class="proj-stack">React · Node.js · Express · MongoDB</p>
-          <ul class="proj-features">
-            <li>Modern salon appointment booking system</li>
-            <li>Scalable MongoDB database architecture</li>
-            <li>Real-time availability and booking features</li>
-          </ul>
-          <div class="proj-btns">
-            <a href="#" class="btn btn-glow btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-            <a href="https://github.com/MohamedThoufiq07" target="_blank" class="btn btn-glass btn-sm"><i
-                class="fab fa-github"></i> Code</a>
+        <article class="proj-entry anim">
+          <span class="proj-index">02</span>
+          <div class="proj-body">
+            <h3 class="proj-title">BookSaloonz</h3>
+            <p class="proj-stack">React &middot; Node.js &middot; Express &middot; MongoDB</p>
+            <ul class="proj-features">
+              <li>Modern salon appointment booking system</li>
+              <li>Scalable MongoDB database architecture</li>
+              <li>Real-time availability and booking features</li>
+            </ul>
+            <div class="proj-links">
+              <a href="#" class="text-link">Live Demo <span>&#10230;</span></a>
+              <a href="https://github.com/MohamedThoufiq07" target="_blank" class="text-link">Code <span>&#10230;</span></a>
+            </div>
           </div>
         </article>
 
-        <article class="proj-card anim">
-          <div class="proj-icon pink"><i class="fas fa-laptop-code"></i></div>
-          <h3 class="proj-title">Personal Portfolio</h3>
-          <p class="proj-stack">HTML · CSS · JavaScript · Vite</p>
-          <ul class="proj-features">
-            <li>Hand-crafted, modern portfolio website</li>
-            <li>Highly responsive and colorful design</li>
-            <li>Fluid animations and interactive elements</li>
-          </ul>
-          <div class="proj-btns">
-            <a href="#home" class="btn btn-glow btn-sm"><i class="fas fa-external-link-alt"></i> View Site</a>
-            <a href="https://github.com/MohamedThoufiq07" target="_blank" class="btn btn-glass btn-sm"><i
-                class="fab fa-github"></i> Code</a>
+        <article class="proj-entry anim">
+          <span class="proj-index">03</span>
+          <div class="proj-body">
+            <h3 class="proj-title">Personal Portfolio</h3>
+            <p class="proj-stack">HTML &middot; CSS &middot; JavaScript &middot; Vite</p>
+            <ul class="proj-features">
+              <li>Hand-crafted, modern portfolio website</li>
+              <li>Highly responsive and colorful design</li>
+              <li>Fluid animations and interactive elements</li>
+            </ul>
+            <div class="proj-links">
+              <a href="#home" class="text-link">View Site <span>&#10230;</span></a>
+              <a href="https://github.com/MohamedThoufiq07" target="_blank" class="text-link">Code <span>&#10230;</span></a>
+            </div>
           </div>
         </article>
 
@@ -232,37 +228,49 @@
   </section>
 
   <!-- ===== CONTACT ===== -->
-  <section id="contact" class="section">
+  <section id="contact" class="section section-tinted">
     <div class="container">
-      <h2 class="sec-title">Get In Touch</h2>
-
-      <div class="contact-icons">
-        <a href="https://linkedin.com/in/a-mohamed-thoufiq-884675366" target="_blank" class="c-icon linkedin">
-          <div class="c-icon-box"><i class="fab fa-linkedin-in"></i></div>
-          <span>LinkedIn</span>
-        </a>
-        <a href="https://github.com/MohamedThoufiq07" target="_blank" class="c-icon github">
-          <div class="c-icon-box"><i class="fab fa-github"></i></div>
-          <span>GitHub</span>
-        </a>
-        <a href="https://wa.me/919600471080" target="_blank" class="c-icon whatsapp">
-          <div class="c-icon-box"><i class="fab fa-whatsapp"></i></div>
-          <span>WhatsApp</span>
-        </a>
-        <a href="mailto:perfectthoufiq@gmail.com" class="c-icon mail">
-          <div class="c-icon-box"><i class="fas fa-envelope"></i></div>
-          <span>Gmail</span>
-        </a>
+      <div class="sec-head anim">
+        <span class="sec-no">04</span>
+        <h2 class="sec-title">Get In <em>Touch</em></h2>
       </div>
 
-      <div class="contact-form-card">
-        <h3>Send a Message</h3>
-        <form id="contact-form" class="contact-form">
-          <input type="text" name="name" placeholder="Your Name" required />
-          <input type="email" name="email" placeholder="Your Email" required />
-          <textarea name="message" rows="4" placeholder="Your Message..." required></textarea>
-          <button type="submit" class="btn btn-glow btn-full">Send <i class="fas fa-paper-plane"></i></button>
-        </form>
+      <div class="contact-grid">
+        <div class="contact-channels anim">
+          <p class="contact-lede">Have a project in mind, or just want to say hello? My inbox is always open.</p>
+          <ul class="channel-list">
+            <li>
+              <a href="https://linkedin.com/in/a-mohamed-thoufiq-884675366" target="_blank" class="channel">
+                <i class="fab fa-linkedin-in"></i><span>LinkedIn</span><em>&#10230;</em>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/MohamedThoufiq07" target="_blank" class="channel">
+                <i class="fab fa-github"></i><span>GitHub</span><em>&#10230;</em>
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/919600471080" target="_blank" class="channel">
+                <i class="fab fa-whatsapp"></i><span>WhatsApp</span><em>&#10230;</em>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:perfectthoufiq@gmail.com" class="channel">
+                <i class="fas fa-envelope"></i><span>Gmail</span><em>&#10230;</em>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact-form-card anim">
+          <h3>Send a Message</h3>
+          <form id="contact-form" class="contact-form">
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="email" name="email" placeholder="Your Email" required />
+            <textarea name="message" rows="4" placeholder="Your Message..." required></textarea>
+            <button type="submit" class="btn btn-ink btn-full">Send <span class="btn-arrow">&#10230;</span></button>
+          </form>
+        </div>
       </div>
     </div>
   </section>
@@ -270,10 +278,10 @@
   <!-- ===== FOOTER ===== -->
   <footer class="footer">
     <div class="container">
-      <p class="footer-main">Portfolio of Mohamed Thoufiq™</p>
+      <p class="footer-main">Portfolio of Mohamed Thoufiq&trade;</p>
       <p class="footer-links">
-        perfectthoufiq@gmail.com |
-        <a href="https://github.com/MohamedThoufiq07" target="_blank">GitHub</a> |
+        perfectthoufiq@gmail.com &mdash;
+        <a href="https://github.com/MohamedThoufiq07" target="_blank">GitHub</a> &mdash;
         <a href="https://linkedin.com/in/a-mohamed-thoufiq-884675366" target="_blank">LinkedIn</a>
       </p>
       <p class="footer-copy">Hand-crafted by Mohamed Thoufiq | 2026 &copy;</p>

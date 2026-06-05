@@ -18,10 +18,10 @@ document.querySelectorAll('.nav-link').forEach(link => {
 const navbar = document.getElementById('navbar');
 window.addEventListener('scroll', () => {
   if (window.scrollY > 50) {
-    navbar.style.background = 'rgba(255, 255, 255, 0.98)';
-    navbar.style.boxShadow = '0 2px 12px rgba(0,0,0,0.06)';
+    navbar.style.background = 'rgba(250, 246, 240, 0.97)';
+    navbar.style.boxShadow = '0 2px 18px rgba(28, 25, 23, 0.06)';
   } else {
-    navbar.style.background = 'rgba(255, 255, 255, 0.92)';
+    navbar.style.background = 'rgba(250, 246, 240, 0.9)';
     navbar.style.boxShadow = 'none';
   }
 }, { passive: true });
@@ -41,16 +41,15 @@ const animObserver = new IntersectionObserver((entries) => {
   });
 }, observerOptions);
 
-// Observe elements with "anim" or "skill-tile" class
-document.querySelectorAll('.anim, .skill-tile').forEach(el => {
+// Observe elements with "anim" class
+document.querySelectorAll('.anim').forEach(el => {
   animObserver.observe(el);
 });
 
-// ─── Staggered Delays for Grid Items ───
-document.querySelectorAll('.skills-grid, .projects-grid').forEach(grid => {
-  const items = grid.children;
-  Array.from(items).forEach((item, i) => {
-    item.style.transitionDelay = `${i * 100}ms`;
+// ─── Staggered Delays for Skill Pills ───
+document.querySelectorAll('.skill-list').forEach(list => {
+  Array.from(list.children).forEach((item, i) => {
+    item.style.transitionDelay = `${i * 60}ms`;
   });
 });
 
@@ -63,11 +62,13 @@ form?.addEventListener('submit', (e) => {
 
   const originalContent = btn.innerHTML;
   btn.innerHTML = '<span><i class="fas fa-check"></i> Sent!</span>';
-  btn.style.background = '#3daf6e';
+  btn.style.background = '#b45f3c';
+  btn.style.borderColor = '#b45f3c';
 
   setTimeout(() => {
     btn.innerHTML = originalContent;
     btn.style.background = '';
+    btn.style.borderColor = '';
     form.reset();
   }, 3000);
 });
