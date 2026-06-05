@@ -5,12 +5,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Mohamed Thoufiq — Full Stack Developer Portfolio" />
-  <title>thoufiqportfolio</title>
+  <title>Mohamed Thoufiq - Full Stack Developer | MERN Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600&display=swap"
-    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
   <link rel="icon" type="image/svg+xml" href="/vite.svg" />
@@ -18,16 +16,42 @@
 
 <body>
 
+  <!-- ===== CUSTOM CURSOR ===== -->
+  <div class="cursor-main" id="cursor" aria-hidden="true"></div>
+
+  <!-- ===== LOADING SCREEN (click to enter) ===== -->
+  <div class="loading-screen" id="loading-screen">
+    <div class="loading-header">
+      <span class="loader-title">MOHAMED THOUFIQ</span>
+      <span class="loader-title">PORTFOLIO</span>
+    </div>
+    <div class="loading-marquee" aria-hidden="true">
+      <div class="loading-marquee-track" id="loading-marquee-track">
+        <span>FULL STACK DEVELOPER</span>
+        <span>MOHAMED THOUFIQ</span>
+        <span>FULL STACK DEVELOPER</span>
+        <span>MOHAMED THOUFIQ</span>
+      </div>
+    </div>
+    <div class="loading-wrap" id="loading-wrap">
+      <div class="loading-hover" id="loading-hover"></div>
+      <button class="loading-button" id="loading-button">
+        <span class="loading-text">OPEN PORTFOLIO</span>
+        <span class="loading-box"></span>
+      </button>
+    </div>
+  </div>
+
   <!-- ===== NAVBAR ===== -->
-  <nav class="navbar" id="navbar">
+  <nav class="navbar nav-fade" id="navbar">
     <div class="nav-inner">
-      <a href="#" class="nav-logo">thoufiq<span class="logo-dot">.</span></a>
+      <a href="#" class="nav-logo" data-cursor="disable">Mohamed Thoufiq</a>
       <ul class="nav-menu" id="nav-menu">
-        <li><a href="#home" class="nav-link">Home</a></li>
-        <li><a href="#skills" class="nav-link">Skills</a></li>
-        <li><a href="#institute" class="nav-link">Institute</a></li>
-        <li><a href="#projects" class="nav-link">Projects</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#home" class="nav-link" data-cursor="disable"><span class="hover-in">Home<span>Home</span></span></a></li>
+        <li><a href="#skills" class="nav-link" data-cursor="disable"><span class="hover-in">Skills<span>Skills</span></span></a></li>
+        <li><a href="#institute" class="nav-link" data-cursor="disable"><span class="hover-in">Institute<span>Institute</span></span></a></li>
+        <li><a href="#projects" class="nav-link" data-cursor="disable"><span class="hover-in">Projects<span>Projects</span></span></a></li>
+        <li><a href="#contact" class="nav-link" data-cursor="disable"><span class="hover-in">Contact<span>Contact</span></span></a></li>
       </ul>
       <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu">
         <i class="fas fa-bars"></i>
@@ -35,258 +59,292 @@
     </div>
   </nav>
 
-  <!-- ===== HERO ===== -->
-  <header id="home" class="hero">
-    <div class="container hero-grid">
-      <div class="hero-text">
-        <p class="eyebrow">Full Stack Developer</p>
-        <h1 class="hero-name">Mohamed<br /><em>Thoufiq</em></h1>
-        <p class="hero-role">Building <em>Scalable</em> Web Solutions</p>
-        <div class="hero-rule"></div>
-        <p class="hero-edu">B.E (Computer Science and Engineering) Honours @ SCAD CET</p>
-        <p class="hero-status">Fresher &mdash; Open to Opportunity</p>
-        <p class="hero-desc">Building robust, scalable, and user-centric web applications. Focused on clean code and
-          efficient architecture.</p>
+  <main>
 
-        <div class="hero-btns">
-          <a href="#projects" class="btn btn-ink">View Projects <span class="btn-arrow">&#10230;</span></a>
-          <a href="/resume.html" target="_blank" class="btn btn-line">Download Resume</a>
+    <!-- ===== HERO / LANDING ===== -->
+    <header id="home" class="landing-section">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="section-container landing-container">
+        <div class="landing-intro">
+          <h2>Hello! I'm</h2>
+          <h1>MOHAMED <br /><span class="accent">THOUFIQ</span></h1>
+        </div>
+
+        <div class="landing-info">
+          <h3>A</h3>
+          <div class="landing-rotate">
+            <h2 class="landing-h2-1">Full Stack Developer</h2>
+            <h2 class="landing-h2-2">MERN Stack Developer</h2>
+          </div>
+        </div>
+
+        <div class="landing-meta nav-fade">
+          <p class="hero-edu">B.E (Computer Science and Engineering) Honours @ SCAD CET</p>
+          <p class="hero-status"><span class="status-dot"></span> Fresher | Open to Opportunity</p>
+          <p class="hero-desc">Building robust, scalable, and user-centric web applications. Focused on clean code and
+            efficient architecture.</p>
+        </div>
+
+        <div class="hero-btns nav-fade">
+          <a href="#projects" class="btn btn-pill" data-cursor="disable">View Projects</a>
+          <a href="/resume.html" target="_blank" class="btn btn-ghost" data-cursor="disable">Download Resume <i
+              class="fas fa-arrow-down"></i></a>
         </div>
       </div>
 
-      <div class="hero-visual">
-        <div class="portrait">
-          <div class="portrait-frame">
-            <img src="/profile.jpg" alt="Mohamed Thoufiq" class="portrait-img"
-              onerror="this.parentElement.innerHTML='<div class=\'portrait-fallback\'>MT</div>'">
-          </div>
-          <p class="portrait-caption">Mern Stack Developer</p>
-        </div>
+      <div class="hero-portrait nav-fade">
+        <img src="/profile.jpg" alt="Mohamed Thoufiq" class="portrait-img"
+          onerror="this.outerHTML='<div class=\'portrait-fallback\'>MT</div>'">
+      </div>
+    </header>
+
+    <!-- ===== MARQUEE ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>MERN STACK DEVELOPER</span><span>&bull;</span>
+        <span>FULL STACK DEVELOPER</span><span>&bull;</span>
+        <span>CLEAN CODE</span><span>&bull;</span>
+        <span>SCALABLE ARCHITECTURE</span><span>&bull;</span>
+        <span>MERN STACK DEVELOPER</span><span>&bull;</span>
+        <span>FULL STACK DEVELOPER</span><span>&bull;</span>
+        <span>CLEAN CODE</span><span>&bull;</span>
+        <span>SCALABLE ARCHITECTURE</span><span>&bull;</span>
       </div>
     </div>
-    <a href="#skills" class="hero-scroll" aria-label="Scroll down">&darr;</a>
-  </header>
 
-  <!-- ===== SKILLS ===== -->
-  <section id="skills" class="section">
-    <div class="container">
-      <div class="sec-head anim">
-        <span class="sec-no">01</span>
-        <h2 class="sec-title">Technical <em>Skills</em></h2>
+    <!-- ===== SKILLS / TECH STACK (reference pyramid) ===== -->
+    <section id="skills" class="techstack-new glow-section">
+      <div class="techstack-content">
+        <h2>Tech Stack</h2>
+        <div class="techstack-pyramid">
+
+          <div class="techstack-row">
+            <button class="techstack-item" title="HTML5" data-cursor="disable">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" />
+              <span>HTML5</span>
+            </button>
+            <button class="techstack-item" title="CSS3" data-cursor="disable">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" />
+              <span>CSS3</span>
+            </button>
+            <button class="techstack-item" title="JavaScript" data-cursor="disable">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                alt="JavaScript" />
+              <span>JavaScript</span>
+            </button>
+            <button class="techstack-item" title="TypeScript" data-cursor="disable">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+                alt="TypeScript" />
+              <span>TypeScript</span>
+            </button>
+            <button class="techstack-item" title="React" data-cursor="disable">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" />
+              <span>React</span>
+            </button>
+          </div>
+
+          <div class="techstack-row">
+            <button class="techstack-item" title="Java" data-cursor="disable">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" />
+              <span>Java</span>
+            </button>
+            <button class="techstack-item" title="Python" data-cursor="disable">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" />
+              <span>Python</span>
+            </button>
+            <button class="techstack-item" title="C" data-cursor="disable">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" />
+              <span>C</span>
+            </button>
+            <button class="techstack-item" title="Node.js" data-cursor="disable">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" />
+              <span>Node.js</span>
+            </button>
+          </div>
+
+          <div class="techstack-row">
+            <button class="techstack-item" title="NestJS" data-cursor="disable">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" alt="NestJS" />
+              <span>NestJS</span>
+            </button>
+            <button class="techstack-item" title="MongoDB" data-cursor="disable">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
+                alt="MongoDB" />
+              <span>MongoDB</span>
+            </button>
+            <button class="techstack-item" title="MySQL" data-cursor="disable">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" />
+              <span>MySQL</span>
+            </button>
+          </div>
+
+          <div class="techstack-row">
+            <button class="techstack-item" title="PostgreSQL" data-cursor="disable">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
+                alt="PostgreSQL" />
+              <span>PostgreSQL</span>
+            </button>
+            <button class="techstack-item" title="Git" data-cursor="disable">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" />
+              <span>Git</span>
+            </button>
+          </div>
+
+          <div class="techstack-row">
+            <button class="techstack-item" title="Vite" data-cursor="disable">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" alt="Vite" />
+              <span>Vite</span>
+            </button>
+          </div>
+
+        </div>
       </div>
+    </section>
 
-      <!-- Frontend -->
-      <div class="skill-row anim">
-        <h3 class="skill-cat">Frontend</h3>
-        <div class="skill-list">
-          <div class="skill-item">
-            <i class="devicon-html5-plain"></i><span>HTML5</span>
+    <!-- ===== INSTITUTE ===== -->
+    <section id="institute" class="section">
+      <div class="section-container">
+        <h2 class="sec-title split-reveal">INSTITUTE</h2>
+
+        <div class="institute-grid">
+          <div class="inst-card anim">
+            <div class="inst-icon"><i class="fas fa-university"></i></div>
+            <h3 class="inst-name">SCAD College of Engineering and Technology</h3>
+            <p class="inst-details">SCAD College of Engineering and Technology</p>
           </div>
-          <div class="skill-item">
-            <i class="devicon-css3-plain"></i><span>CSS3</span>
-          </div>
-          <div class="skill-item">
-            <i class="devicon-javascript-plain"></i><span>JavaScript</span>
-          </div>
-          <div class="skill-item">
-            <i class="devicon-react-original"></i><span>React</span>
+
+          <div class="inst-card anim">
+            <div class="inst-icon"><i class="fas fa-graduation-cap"></i></div>
+            <h3 class="inst-name">Anna University</h3>
+            <p class="inst-details">B.E. Computer Science and Engineering 2022 - 2026</p>
+            <p class="inst-passout">Year of Passout: 2026</p>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- Backend -->
-      <div class="skill-row anim">
-        <h3 class="skill-cat">Backend</h3>
-        <div class="skill-list">
-          <div class="skill-item">
-            <i class="devicon-java-plain"></i><span>Java</span>
-          </div>
-          <div class="skill-item">
-            <i class="devicon-nodejs-plain"></i><span>Node.js</span>
-          </div>
-          <div class="skill-item">
-            <i class="devicon-c-plain"></i><span>C</span>
-          </div>
-          <div class="skill-item">
-            <i class="devicon-python-plain"></i><span>Python</span>
-          </div>
-          <div class="skill-item">
-            <i class="devicon-typescript-plain"></i><span>TypeScript</span>
-          </div>
-          <div class="skill-item">
-            <i class="devicon-nestjs-plain"></i><span>NestJS</span>
-          </div>
-        </div>
+    <!-- ===== PROJECTS (horizontal scroll) ===== -->
+    <section id="projects" class="work-section glow-section">
+      <div class="work-head">
+        <h2 class="sec-title split-reveal">FEATURED PROJECTS</h2>
       </div>
 
-      <!-- Databases -->
-      <div class="skill-row anim">
-        <h3 class="skill-cat">Databases</h3>
-        <div class="skill-list">
-          <div class="skill-item">
-            <i class="devicon-mongodb-plain"></i><span>MongoDB</span>
+      <div class="work-flex" id="work-flex">
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <span class="proj-no">01</span>
+            <i class="fas fa-user-graduate proj-glyph"></i>
           </div>
-          <div class="skill-item">
-            <i class="devicon-mysql-plain"></i><span>MySQL</span>
-          </div>
-          <div class="skill-item">
-            <i class="devicon-postgresql-plain"></i><span>PostgreSQL</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== INSTITUTE ===== -->
-  <section id="institute" class="section section-tinted">
-    <div class="container">
-      <div class="sec-head anim">
-        <span class="sec-no">02</span>
-        <h2 class="sec-title">Insti<em>tute</em></h2>
-      </div>
-
-      <div class="institute-grid">
-        <div class="inst-item anim">
-          <span class="inst-icon"><i class="fas fa-university"></i></span>
-          <h3 class="inst-name">SCAD College of Engineering and Technology</h3>
-          <p class="inst-details">SCAD College of Engineering and Technology</p>
-        </div>
-
-        <div class="inst-item anim">
-          <span class="inst-icon"><i class="fas fa-graduation-cap"></i></span>
-          <h3 class="inst-name">Anna University</h3>
-          <p class="inst-details">B.E. Computer Science and Engineering 2022 - 2026</p>
-          <p class="inst-passout">Year of Passout: 2026</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== PROJECTS ===== -->
-  <section id="projects" class="section">
-    <div class="container">
-      <div class="sec-head anim">
-        <span class="sec-no">03</span>
-        <h2 class="sec-title">Featured <em>Projects</em></h2>
-      </div>
-
-      <div class="projects-list">
-
-        <article class="proj-entry anim">
-          <span class="proj-index">01</span>
-          <div class="proj-body">
-            <h3 class="proj-title">Student Management System</h3>
-            <p class="proj-stack">React &middot; Node.js &middot; Express &middot; PostgreSQL</p>
-            <ul class="proj-features">
-              <li>Comprehensive student records management</li>
-              <li>JWT authentication &amp; secure admin dashboard</li>
-              <li>PostgreSQL database for reliable data storage</li>
-            </ul>
-            <div class="proj-links">
-              <a href="#" class="text-link">Live Demo <span>&#10230;</span></a>
-              <a href="https://github.com/MohamedThoufiq07" target="_blank" class="text-link">Code <span>&#10230;</span></a>
-            </div>
-          </div>
-        </article>
-
-        <article class="proj-entry anim">
-          <span class="proj-index">02</span>
-          <div class="proj-body">
-            <h3 class="proj-title">BookSaloonz</h3>
-            <p class="proj-stack">React &middot; Node.js &middot; Express &middot; MongoDB</p>
-            <ul class="proj-features">
-              <li>Modern salon appointment booking system</li>
-              <li>Scalable MongoDB database architecture</li>
-              <li>Real-time availability and booking features</li>
-            </ul>
-            <div class="proj-links">
-              <a href="#" class="text-link">Live Demo <span>&#10230;</span></a>
-              <a href="https://github.com/MohamedThoufiq07" target="_blank" class="text-link">Code <span>&#10230;</span></a>
-            </div>
-          </div>
-        </article>
-
-        <article class="proj-entry anim">
-          <span class="proj-index">03</span>
-          <div class="proj-body">
-            <h3 class="proj-title">Personal Portfolio</h3>
-            <p class="proj-stack">HTML &middot; CSS &middot; JavaScript &middot; Vite</p>
-            <ul class="proj-features">
-              <li>Hand-crafted, modern portfolio website</li>
-              <li>Highly responsive and colorful design</li>
-              <li>Fluid animations and interactive elements</li>
-            </ul>
-            <div class="proj-links">
-              <a href="#home" class="text-link">View Site <span>&#10230;</span></a>
-              <a href="https://github.com/MohamedThoufiq07" target="_blank" class="text-link">Code <span>&#10230;</span></a>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== CONTACT ===== -->
-  <section id="contact" class="section section-tinted">
-    <div class="container">
-      <div class="sec-head anim">
-        <span class="sec-no">04</span>
-        <h2 class="sec-title">Get In <em>Touch</em></h2>
-      </div>
-
-      <div class="contact-grid">
-        <div class="contact-channels anim">
-          <p class="contact-lede">Have a project in mind, or just want to say hello? My inbox is always open.</p>
-          <ul class="channel-list">
-            <li>
-              <a href="https://linkedin.com/in/a-mohamed-thoufiq-884675366" target="_blank" class="channel">
-                <i class="fab fa-linkedin-in"></i><span>LinkedIn</span><em>&#10230;</em>
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/MohamedThoufiq07" target="_blank" class="channel">
-                <i class="fab fa-github"></i><span>GitHub</span><em>&#10230;</em>
-              </a>
-            </li>
-            <li>
-              <a href="https://wa.me/919600471080" target="_blank" class="channel">
-                <i class="fab fa-whatsapp"></i><span>WhatsApp</span><em>&#10230;</em>
-              </a>
-            </li>
-            <li>
-              <a href="mailto:perfectthoufiq@gmail.com" class="channel">
-                <i class="fas fa-envelope"></i><span>Gmail</span><em>&#10230;</em>
-              </a>
-            </li>
+          <h3 class="proj-title">Student Management System</h3>
+          <p class="proj-stack">React &middot; Node.js &middot; Express &middot; PostgreSQL</p>
+          <ul class="proj-features">
+            <li>Comprehensive student records management</li>
+            <li>JWT authentication &amp; secure admin dashboard</li>
+            <li>PostgreSQL database for reliable data storage</li>
           </ul>
+          <div class="proj-btns">
+            <a href="#" class="btn btn-pill btn-sm" data-cursor="disable">Live Demo</a>
+            <a href="https://github.com/MohamedThoufiq07" target="_blank" class="btn btn-ghost btn-sm"
+              data-cursor="disable"><i class="fab fa-github"></i> Code</a>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <span class="proj-no">02</span>
+            <i class="fas fa-spa proj-glyph"></i>
+          </div>
+          <h3 class="proj-title">BookSaloonz</h3>
+          <p class="proj-stack">React &middot; Node.js &middot; Express &middot; MongoDB</p>
+          <ul class="proj-features">
+            <li>Modern salon appointment booking system</li>
+            <li>Scalable MongoDB database architecture</li>
+            <li>Real-time availability and booking features</li>
+          </ul>
+          <div class="proj-btns">
+            <a href="#" class="btn btn-pill btn-sm" data-cursor="disable">Live Demo</a>
+            <a href="https://github.com/MohamedThoufiq07" target="_blank" class="btn btn-ghost btn-sm"
+              data-cursor="disable"><i class="fab fa-github"></i> Code</a>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <span class="proj-no">03</span>
+            <i class="fas fa-laptop-code proj-glyph"></i>
+          </div>
+          <h3 class="proj-title">Personal Portfolio</h3>
+          <p class="proj-stack">HTML &middot; CSS &middot; JavaScript &middot; Vite</p>
+          <ul class="proj-features">
+            <li>Hand-crafted, modern portfolio website</li>
+            <li>Highly responsive and colorful design</li>
+            <li>Fluid animations and interactive elements</li>
+          </ul>
+          <div class="proj-btns">
+            <a href="#home" class="btn btn-pill btn-sm" data-cursor="disable">View Site</a>
+            <a href="https://github.com/MohamedThoufiq07" target="_blank" class="btn btn-ghost btn-sm"
+              data-cursor="disable"><i class="fab fa-github"></i> Code</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section contact-section">
+      <div class="section-container">
+        <h2 class="sec-title split-reveal">GET IN TOUCH</h2>
+
+        <div class="contact-icons">
+          <a href="https://linkedin.com/in/a-mohamed-thoufiq-884675366" target="_blank" class="c-icon contact-box"
+            data-cursor="disable">
+            <div class="c-icon-box"><i class="fab fa-linkedin-in"></i></div>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://github.com/MohamedThoufiq07" target="_blank" class="c-icon contact-box"
+            data-cursor="disable">
+            <div class="c-icon-box"><i class="fab fa-github"></i></div>
+            <span>GitHub</span>
+          </a>
+          <a href="https://wa.me/919600471080" target="_blank" class="c-icon contact-box" data-cursor="disable">
+            <div class="c-icon-box"><i class="fab fa-whatsapp"></i></div>
+            <span>WhatsApp</span>
+          </a>
+          <a href="mailto:perfectthoufiq@gmail.com" class="c-icon contact-box" data-cursor="disable">
+            <div class="c-icon-box"><i class="fas fa-envelope"></i></div>
+            <span>Gmail</span>
+          </a>
         </div>
 
-        <div class="contact-form-card anim">
+        <div class="contact-form-card contact-box">
           <h3>Send a Message</h3>
           <form id="contact-form" class="contact-form">
             <input type="text" name="name" placeholder="Your Name" required />
             <input type="email" name="email" placeholder="Your Email" required />
             <textarea name="message" rows="4" placeholder="Your Message..." required></textarea>
-            <button type="submit" class="btn btn-ink btn-full">Send <span class="btn-arrow">&#10230;</span></button>
+            <button type="submit" class="btn btn-pill btn-full" data-cursor="disable">Send <i
+                class="fas fa-paper-plane"></i></button>
           </form>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===== FOOTER ===== -->
-  <footer class="footer">
-    <div class="container">
-      <p class="footer-main">Portfolio of Mohamed Thoufiq&trade;</p>
-      <p class="footer-links">
-        perfectthoufiq@gmail.com &mdash;
-        <a href="https://github.com/MohamedThoufiq07" target="_blank">GitHub</a> &mdash;
-        <a href="https://linkedin.com/in/a-mohamed-thoufiq-884675366" target="_blank">LinkedIn</a>
-      </p>
-      <p class="footer-copy">Hand-crafted by Mohamed Thoufiq | 2026 &copy;</p>
-    </div>
-  </footer>
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="section-container">
+        <p class="footer-main">Portfolio of Mohamed Thoufiq&trade;</p>
+        <p class="footer-links">
+          perfectthoufiq@gmail.com |
+          <a href="https://github.com/MohamedThoufiq07" target="_blank" data-cursor="disable">GitHub</a> |
+          <a href="https://linkedin.com/in/a-mohamed-thoufiq-884675366" target="_blank"
+            data-cursor="disable">LinkedIn</a>
+        </p>
+        <p class="footer-copy">Hand-crafted by Mohamed Thoufiq | 2026 &copy;</p>
+      </div>
+    </footer>
+
+  </main>
 
   <script type="module" src="/src/main.js"></script>
 </body>
