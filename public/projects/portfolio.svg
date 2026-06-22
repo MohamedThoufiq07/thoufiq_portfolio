@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <rect width="800" height="480" fill="#0b080c"/>
+  <rect x="40" y="40" width="720" height="400" rx="16" fill="#141018" stroke="#c2a4ff" stroke-opacity="0.3"/>
+  <rect x="60" y="60" width="680" height="36" rx="8" fill="#0f0d12"/>
+  <circle cx="82" cy="78" r="6" fill="#ef4444" fill-opacity="0.7"/>
+  <circle cx="102" cy="78" r="6" fill="#fbbf24" fill-opacity="0.7"/>
+  <circle cx="122" cy="78" r="6" fill="#22c55e" fill-opacity="0.7"/>
+  <rect x="200" y="72" width="300" height="12" rx="6" fill="#fff" fill-opacity="0.08"/>
+  <rect x="60" y="110" width="680" height="310" rx="10" fill="#0f0d12"/>
+  <text x="100" y="180" fill="#c2a4ff" font-family="monospace" font-size="28" font-weight="600">MOHAMED THOUFIQ</text>
+  <text x="100" y="220" fill="#8b5cf6" font-family="monospace" font-size="18">Full Stack Developer</text>
+  <rect x="100" y="250" width="180" height="40" rx="20" fill="#8b5cf6"/>
+  <rect x="300" y="250" width="140" height="40" rx="20" fill="none" stroke="#c2a4ff" stroke-opacity="0.4"/>
+  <rect x="500" y="130" width="180" height="220" rx="90" fill="#8b5cf6" fill-opacity="0.15" stroke="#c2a4ff" stroke-opacity="0.3"/>
+  <rect x="100" y="320" width="400" height="8" rx="4" fill="#fff" fill-opacity="0.08"/>
+  <rect x="100" y="340" width="350" height="8" rx="4" fill="#fff" fill-opacity="0.06"/>
+  <rect x="100" y="360" width="380" height="8" rx="4" fill="#fff" fill-opacity="0.06"/>
+</svg>

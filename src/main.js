@@ -80,8 +80,8 @@ function initialFX() {
   lenis.start();
   document.getElementsByTagName('main')[0].classList.add('main-active');
 
-  // settle the body on the light base after the black pill wipe
-  gsap.to('body', { backgroundColor: '#eae5ec', duration: 0.5, delay: 0.1 });
+  // settle the body on the dark base after the black pill wipe
+  gsap.to('body', { backgroundColor: '#0b080c', duration: 0.5, delay: 0.1 });
 
   // char-split blur reveal on the intro text
   const introSplit = new SplitText(
@@ -280,9 +280,9 @@ window.addEventListener(
   'scroll',
   () => {
     if (window.scrollY > 50) {
-      navbar.style.background = 'rgba(234, 229, 236, 0.92)';
+      navbar.style.background = 'rgba(11, 8, 12, 0.92)';
     } else {
-      navbar.style.background = 'rgba(234, 229, 236, 0.65)';
+      navbar.style.background = 'rgba(11, 8, 12, 0.72)';
     }
   },
   { passive: true }
